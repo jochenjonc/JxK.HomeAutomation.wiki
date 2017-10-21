@@ -33,4 +33,5 @@ Now you can control roller shutters will respond to the commands of the new remo
 # Software
 ## Windows 10 IoT Core
 As operating system I'll use Windows 10 IoT Core.  
-Microsoft has a very nice site that helps you with the installation of Windows 10 IoT Core on several devices. Go have a look at it https://developer.microsoft.com/en-us/windows/iot/getstarted.
+Microsoft has a very nice site that helps you with the installation of Windows 10 IoT Core on several devices.  
+Go have a look at it https://developer.microsoft.com/en-us/windows/iot/getstarted.
