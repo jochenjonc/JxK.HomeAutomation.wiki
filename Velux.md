@@ -18,5 +18,5 @@ Next up is a relay board. With relays you can open and close circuits, those cir
 On the WaveShare site there is also wiki page that contains all information needed to use the relay board. See https://www.waveshare.com/wiki/RPi_Relay_Board.
 
 # Software
-## Windows 10 Iot Core
-https://developer.microsoft.com/en-us/windows/iot/getstarted
+## Windows 10 IoT Core
+As operating system I'll use Windows 10 IoT Core. Microsoft has a very nice site that helps you with the installation of Windows 10 IoT Core on several devices. Go have a look at it https://developer.microsoft.com/en-us/windows/iot/getstarted.
