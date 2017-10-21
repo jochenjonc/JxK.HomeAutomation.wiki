@@ -19,6 +19,7 @@ On the WaveShare site there is also wiki page that contains all information need
 
 # Remote control
 My roller shutters are controlled via a separate module by Velux, the KUX 110. This device comes with a remote control with 3 buttons (up, down & stop) and can control only a single roller blind. I have multiple of those remote controls laying around the house.
+
 ![KUX 100 Remote Control](http://www.loftsolutions.co.uk/thumb.ashx/shared/images/products/velux-kux-remote-loft-solutions.jpg/200x200-7-75-1-f0_ffffff_11.jpg)
 
 For this project I even bought an extra remote control, to break apart, on Ebay. Just the remote control, not a whole KUX 100 unit. With the following procedure the new remote control can be programmed to open the roller shutters of all windows. (See the [KUX 100 manual](http://velcdn.azureedge.net/~/media/marketing/ch/fachleute/einbauanleitungen/elektro-nachrustung/elektrische-steuerung%20einzelkomponenten/velux_kux_100_d_f.pdf) on page 13)
