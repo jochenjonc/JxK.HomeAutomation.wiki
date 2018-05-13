@@ -8,7 +8,7 @@ But I've found a cheaper way in a blog post by Eric Grasland, http://egrasland.b
 This is the computer that runs my HomeAutomation software, I bought a Raspberry Pi 3 Model B.  
 Go to https://www.raspberrypi.org/ for more information.
 
-![Raspberry Pi 3 Model B](images/Raspberry Pi 3 Model B.jpg)
+[[/images/Raspberry_Pi_3_Model_B.jpg|Raspberry Pi 3 Model B]]
 
 ## Relay board
 Next up is a relay board. With relays you can open and close circuits, those circuits can have an other electric tension supply than the device that controls the relay. I bought a relay board from [WaveShare](https://www.waveshare.com/rpi-relay-board.htm), the advantage of this one is that it fit's perfectly on the GPIO pins and saves some wiring.
